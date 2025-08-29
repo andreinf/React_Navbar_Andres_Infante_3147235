@@ -1,13 +1,12 @@
-Este proyecto contiene un componente Navbar en React que es responsivo y tiene un menú móvil funcional.
+# React + Vite
 
-Características
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Logo a la izquierda (Mi App)
+Currently, two official plugins are available:
 
-Menú horizontal para pantallas grandes: Inicio, Servicios, Contacto
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-Menú móvil oculto que aparece al hacer clic en el icono de hamburguesa
+## Expanding the ESLint configuration
 
-Icono de hamburguesa cambia a “X” cuando el menú está abierto
-
-Estilos con Tailwind: fondo de marca, texto blanco, padding consistente y efecto hover
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
